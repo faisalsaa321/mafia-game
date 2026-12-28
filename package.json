@@ -1,0 +1,9 @@
+{
+  "name": "mafia-game",
+  "version": "1.0.0",
+  "description": "لعبة مافيا جماعية: كل لاعب من جواله",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/simulate.js" },
+  "engines": { "node": ">=18" },
+  "private": true
+}
